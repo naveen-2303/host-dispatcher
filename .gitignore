@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+*.pem
+*.zip
+*.log
+.vscode/
+.idea/
+*.o
+/host_dispatcher
+/process_runner
+/test_memory
+/test_resources
+/test_scheduler
+/test_member1
